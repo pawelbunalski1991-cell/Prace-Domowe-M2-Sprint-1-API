@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rick and Morty - Postacie</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Rick and Morty - Postacie</h1>
+      </header>
+
+      <div class="filters">
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Wyszukaj postać po nazwie..."
+        />
+
+        <div class="radio-group">
+          <label>
+            <input type="radio" name="status" value="alive" checked />
+            żywy
+          </label>
+          <label>
+            <input type="radio" name="status" value="dead" />
+            martwy
+          </label>
+          <label>
+            <input type="radio" name="status" value="unknown" />
+            nieznany
+          </label>
+        </div>
+      </div>
+
+      <div id="charactersGrid" class="characters-grid"></div>
+
+      <div id="noResults" class="no-results" style="display: none">
+        Nie znaleziono postaci spełniających kryteria wyszukiwania.
+      </div>
+
+      <div class="pagination">
+        <button id="prevBtn" disabled>←</button>
+        <button id="nextBtn">→</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
